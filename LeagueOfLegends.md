@@ -1,0 +1,1 @@
+Este iria ser minha 3º prova da faculdade, porem coisas mudaram e eu tive que cancelar ele na metade. o objetivo era criar uma imagem de elo, nick, level etc apenas usando o python. atualmente ele apenas pega a imagem de skin aleatoria do campeão com maior maestria do usuario

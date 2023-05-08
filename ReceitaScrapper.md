@@ -1,0 +1,1 @@
+Este projeto utiliza webdriver do google, então baixe-o e configure-o dentro do programa para utilizar. os leilões são disponiveis [neste link](http://www25.receita.fazenda.gov.br/sle-sociedade/portal) e ele apenas extrai um .txt do lote, mas que facilita para você importar num excell, por exemplo.

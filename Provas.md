@@ -1,0 +1,1 @@
+Foram minhas provas de programação da faculdade, que eu fiquei com média 10. não tem aplicações práticas por que eu apenas tenho as respostas das provas e não as perguntas :/

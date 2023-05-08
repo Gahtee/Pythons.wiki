@@ -1,0 +1,1 @@
+Um projeto que serviu como base para outro. utiliza a nekosapi e eu estava tentando aprender como funciona a mostragem de imagens em python para o projeto do [league](https://github.com/Gahtee/Pythons/wiki/LeagueOfLegends) mas ele não tem nenhum objetivo prático.

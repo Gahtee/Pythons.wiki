@@ -1,0 +1,1 @@
+este é o mais simples, ele apenas calcula os números primos até determinado numero usando uma teoria que eu acredito fielmente estar incorreta :)
